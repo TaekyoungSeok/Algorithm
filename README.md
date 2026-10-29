@@ -28,3 +28,7 @@
 * 병합 정렬 (Merge_Sort)
 * 퀵 정렬 (Quick_Sort)
 * 힙 정렬 (Heap_Sort)
+
+# 4. Search
+
+* 이진 트리 (BST)
