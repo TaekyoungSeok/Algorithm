@@ -25,7 +25,7 @@
 * 이미 정렬이 되어있는 지 판단하는 버블 정렬 *정렬된 경우 O(n) (Bubble_Sort_2)
 * 재귀 방식을 사용하지 않은 삽입 정렬 (Insertion_Sort_1)
 * 재귀 방식을 사용한 삽입 정렬 (Insertion_Sort_2)
-* 병합 정렬 (Merge_Sort)
+* 병합 정렬 (Merge_Sort) (분할 정복)
 * 퀵 정렬 (Quick_Sort)
 * 힙 정렬 (Heap_Sort)
 
