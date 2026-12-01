@@ -32,3 +32,7 @@
 # 4. Search
 
 * 이진 트리 (BST)
+
+# 5. Divide_And_Conquer
+
+* 거듭제곱 계산 (Power)
