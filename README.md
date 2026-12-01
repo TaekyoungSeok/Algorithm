@@ -37,3 +37,4 @@
 
 * 거듭제곱 계산 (Power)
 * 피보나치 수열 계산 (Fibonacci) (numpy 미사용)
+* 투에-모스 문자열 (Thue-Morse)
