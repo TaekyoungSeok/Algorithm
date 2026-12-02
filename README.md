@@ -43,3 +43,7 @@
 * 최장 공통 부분순서 찾기 (Longest_Common_Subsequence)
 * 행렬의 최소 곱셈 횟수 찾기 (Matrix_Chain)
 * 구간 합 (RangeSum)
+
+# 7. Greedy
+
+* 정해진 용량 내 최대 이익 문제 (Knapsack) (0/1, Fractional 둘 다 구현)
