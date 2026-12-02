@@ -43,3 +43,4 @@
 
 * 피보나치 수열 (Fibonacci_DP)
 * 경로찾기 문제 (MatrixPath)
+* 최장 공통 부분순서 찾기 (Longest_Common_Subsequence)
