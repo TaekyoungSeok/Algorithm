@@ -47,3 +47,4 @@
 # 7. Greedy
 
 * 정해진 용량 내 최대 이익 문제 (Knapsack) (0/1, Fractional 둘 다 구현)
+* 허프만 코딩 (HuffmanCoding)
