@@ -50,3 +50,4 @@
 * 허프만 코딩 (HuffmanCoding)
 * 크루스칼 알고리즘을 이용한 최소 신장 트리 만들기 (MST_Kruskal (주석 : path compression을 적용한 find()))
 * 프림 알고리즘을 이용한 최소 신장 트리 만들기 (MST_Prim)
+* 다익스트라 알고리즘을 이용한 최단 경로 탐색 (Dijkstra)
