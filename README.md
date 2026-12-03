@@ -48,3 +48,4 @@
 
 * 정해진 용량 내 최대 이익 문제 (Knapsack) (0/1, Fractional 둘 다 구현)
 * 허프만 코딩 (HuffmanCoding)
+* 크루스칼 알고리즘을 이용한 최소 신장 트리 만들기 (MST_Kruskal)
